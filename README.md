@@ -1,5 +1,9 @@
 # Databricks E-Commerce Data Engineering Project
 
+
+<img width="1906" height="680" alt="image" src="https://github.com/user-attachments/assets/8c3b85f3-fdb3-4539-be10-d758ceee4829" />
+
+
 ## 1. Project overview
 
 This project implements an end-to-end E-commerce data engineering workflow on Azure Databricks. It ingests source Parquet files from Azure Data Lake Storage Gen2 (ADLS Gen2), processes them through Bronze and Silver layers, and builds Gold-layer customer/product dimensions and an orders fact table.
